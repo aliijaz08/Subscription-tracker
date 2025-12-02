@@ -1,0 +1,28 @@
+{
+  "name": "subscription--tracker",
+  "version": "1.0.0",
+  "description": "A simple Express API for tracking subscriptions.",
+  "main": "Server/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development nodemon --require dotenv/config Server/app.js",
+    "start": "cross-env NODE_ENV=production node Server/app.js"
+  },
+  "dependencies": {
+    "@arcjet/inspect": "^1.0.0-beta.14",
+    "@arcjet/node": "^1.0.0-beta.14",
+    "@upstash/qstash": "^2.8.4",
+    "@upstash/workflow": "^0.2.4",
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.19.2",
+    "nodemailer": "^7.0.11",
+    "puppeteer": "^24.29.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.4"
+  }
+}
